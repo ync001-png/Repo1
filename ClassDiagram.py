@@ -1,10 +1,12 @@
 class Instrument: # Instrument class. A Rough class Diagram that takes in the name and type of instrument.
 
-    def __init__(self, name, type): #initializing the name and type of instrument.
+    def __init__(self, name, type, sound): #initializing the name and type of instrument.
 
         self.name = name
 
         self.type = type
+
+        self.sound = sound
 
     def play(self): # Functiontion to play the instrument.
 
@@ -29,3 +31,4 @@ class Instrument: # Instrument class. A Rough class Diagram that takes in the na
         if user_input == "Trumpet":
 
             return "This is a brass instrument."
+        
